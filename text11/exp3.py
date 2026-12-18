@@ -1,0 +1,5 @@
+msg = input("请输入要追加的内容：")
+f = open("test.txt", "a", encoding="utf-8")
+f.write(msg + "\n")
+f.close()
+print("追加完成")
